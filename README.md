@@ -13,3 +13,9 @@ The consuming application chooses delivery. A form can work as HTML alone. A slo
 Compare a native form, an optional modal and a browser editor. Record behavior, accessibility, download size and maintenance cost. Start with reviewed Rust ports. Decide the scope of wrappers and package resolution after these trials.
 
 [DESIGN.md](DESIGN.md) · [PORTING.md](PORTING.md) · [POLICY.md](POLICY.md) · [AGENTS.md](AGENTS.md)
+
+## Open choice
+
+Rust ports give control over dependencies but require ongoing parity work. Typed JS adapters preserve browser features but introduce a second runtime.
+
+**Trial proposal** — Keep the package service native. Compare Rust forms and an isolated editor adapter on accessibility, transfer size and update effort before allowing exceptions.

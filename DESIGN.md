@@ -21,3 +21,15 @@ DOM 必須のエディターをサーバー専用構成で選んだら不足機�
 Compare exact pins with range solving, local snapshots with a shared registry, and Rust-only ports with reviewed adapters. Test scoped names, optional dependencies, peer conflicts and platform-specific exports before defining a compatibility level.
 
 完全固定と範囲解決、ローカルスナップショットと共有レジストリ、Rust 限定移植と審査済みアダプターを比較します。スコープ名、任意依存、peer 競合、環境別エクスポートを試してから互換範囲を定めます。
+
+## Open choice / 未決の選択肢
+
+Rust ports give control over dependencies but require ongoing parity work. Typed JS adapters preserve browser features but introduce a second runtime.
+
+Rust 移植は依存を管理しやすい分、互換性維持に工数がかかります。型付き JS アダプターはブラウザー機能を活用できますが実行環境が増えます。
+
+**Trial proposal / 試行案**
+
+Keep the package service native. Compare Rust forms and an isolated editor adapter on accessibility, transfer size and update effort before allowing exceptions.
+
+管理サービスはネイティブのまま、Rust フォームと隔離したエディター連携で操作性、転送量、更新工数を比較して例外の可否を決めます。
