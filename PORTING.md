@@ -18,3 +18,9 @@ Keep the package service native. Compare Rust forms and an isolated editor adapt
 管理サービスはネイティブのまま、Rust フォームと隔離したエディター連携で操作性、転送量、更新工数を比較して例外の可否を決めます。
 
 Record the baseline, identical input, observed difference and reversal condition. / 基準構成、共通入力、実測差、元に戻す条件を記録します。
+
+## Automatic updates / 自動更新
+
+Hypothetical fixture: 1.2.3 → 1.2.4 may qualify. Hold 1.3.0, 2.0.0, prereleases, digest mismatches, concurrent edits and failed AI review. Simulate service failure after switching, restart during recovery and a repeated scan. Verify that the old snapshot is usable and the same failing digest is never retried automatically. / 仮想例ではパッチだけを候補とし、マイナー、メジャー、試験版、ハッシュ不一致、同時編集、AI審査失敗は保留します。切替後の障害、復旧中の再起動、再走査を試験し、旧版の動作と失敗した版の再適用防止を確認します。
+
+After staging, verify https://easy-web.tokyo/rnpm, direct reloads, deep links, asset paths, mobile and desktop access, authorization and isolation from adjacent routes. Restore the previous open-easy-web routing snapshot if any check fails. / ステージングで上記URL、再読込、深いリンク、資産、スマホとPC、認可、他経路への影響を検証します。失敗時は open-easy-web の直前の経路設定に戻します。
